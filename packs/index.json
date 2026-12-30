@@ -1,4 +1,5 @@
 [
 {"id": "jodhpur", "v": 2026123002, "name": "Jodhpur", "state": "Rajasthan", "about": "The blue city below Mehrangarh Fort.", "lat": 26.29677, "lon": 73.03514, "n": 16, "kb": 358, "kb3": 113},
+{"id": "udaipur", "v": 2026123100, "name": "Udaipur", "state": "Rajasthan", "about": "The city of lakes, with palaces along the shore of Lake Pichola.", "lat": 24.57872, "lon": 73.68626, "n": 34, "kb": 239, "kb3": 16},
 {"id": "ujjain", "v": 2026123100, "name": "Ujjain", "state": "Madhya Pradesh", "about": "City of Mahakal on the river Shipra, full of temples and ghats.", "lat": 23.19, "lon": 75.778, "n": 26, "kb": 167, "kb3": 45}
 ]
